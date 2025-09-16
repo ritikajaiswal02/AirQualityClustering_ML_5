@@ -45,7 +45,7 @@ This project analyzes **PM2.5 pollution data** of Indian cities and categorizes 
 ![Visualization](./visualization.png)  
 
 ## 📂 Presentation  
-[Click here to view the presentation](./ML_Task4.pptx)  
+[Click here to view the presentation](./ML_task4.pptx)  
  
 
 ## 📚 Key Learnings  
